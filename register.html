@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIGN UP - GMMTV Shop HTML</title>
+</head>
+<body>
+
+  <h1>Step 2 : Information</h1>
+  <p style="color: red;">**โปรดกรอกข้อมูลเป็นภาษาอังกฤษ หรือ ภาษาไทย / PLEASE FILL IN THAI OR ENGLISH</p>
+
+  <form action="#" method="post">
+
+    <h3>PERSONAL INFORMATION / ข้อมูลส่วนบุคคล</h3>
+
+     <table width="63%">
+            <tr>
+                <td>
+                    <label for="firstname">FIRSTNAME / ชื่อ</label><br>
+                    <input type="text" id="firstname" name="firstname" style="width:400px; height:35px;" required
+                    required minlength="4" maxlength="20"
+                    pattern="[a-zA-Z0-9_]+"
+                    title="ใช้ได้เฉพาะ a-z, 0-9 และ _ ความยาว 4-20 ตัว">
+                </td>
+
+                <td>
+                    <label for="lastname">LAST NAME / นามสกุล</label><br>
+                    <input type="text" id="lastname" name="lastname" style="width:400px; height:35px;" required
+                    required minlength="4" maxlength="20"
+                    pattern="[a-zA-Z0-9_]+"
+                    title="ใช้ได้เฉพาะ a-z, 0-9 และ _ ความยาว 4-20 ตัว">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                  <label for="email">EMail / ที่อยู่อีเมล </label><br>
+                  <input type="email" id="email" name="email" style="width:400px; height:35px;" required>
+                </td>
+            
+
+                <td>
+                  <label for="phone">PHONE / เบอร์โทรศัพท์ </label><br>
+                  <input type="tel" id="phone" name="phone" style="width:400px; height:35px;" required
+                  title="ตัวเลข 10 หลัก ขึ้นต้นด้วย 0">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                  <label for="birthdate">DATE OF BIRTH / วันเดือนปีเกิด</label><br>
+                  <input type="date" id="birthdate" name="birthdate" style="width:400px; height:35px;" required>
+                </td>
+
+                <td>
+                  <label for="gender">GENDER / เพศ</label><br>
+                  <select id="gender" name="gender" style="width:407px; height:35px;" required>
+                        <option value="">--- กรุณาเลือก ---</option>
+                        <option value="female">Female / เพศหญิง</option>
+                        <option value="male">Male / เพศชาย</option>
+                  </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                  <label for="password">PASSWORD / รหัสผ่าน</label><br>
+                  <input type="password" id="password" name="password" style="width: 400px; height: 35px;" 
+                       minlength="8" autocomplete="new-password" required>
+                </td>
+
+                <td>
+                  <label for="confirm_password">CONFIRM PASSWORD / ยืนยันรหัสผ่าน</label><br>
+                  <input type="password" id="confirm_password" name="confirm_password" style="width: 400px; height: 35px;"
+                        minlength="8" autocomplete="new-password" required>
+                </td>
+            </tr>
+      </table>
+            <p style="color: red; font-size: 12px;" >* Password must contain upper & lowercase letters, numbers, and be at least 8 characters.</p>
+            <p style="color: red; font-size: 12px;">* รหัสผ่านต้องมีตัวอักษรพิมพ์เล็ก, พิมพ์ใหญ่, ตัวเลข และยาวอย่างน้อย 8 ตัวอักษร</p><br>
+
+    <h3>Address Information / ข้อมูลที่อยู่</h3>
+      <p>
+                <label for="destination">PLEASE SELECT DESTINATION / กรุณาเลือก</label><br>
+                <input type="text" id="destination" name="destination" list="country" style="width:830px; height:35px;" required>
+                <datalist id="country">
+                    <option value="THAILAND">
+                    <option value="FRANCE">
+                    <option value="GERMANY">
+                    <option value="INDIA">
+                    <option value="ITALY">
+                    <option value="UNITED KINGDOM">
+                    <option value="UNITED STATES OF AMERICA">
+                    <option value="CHINA">
+                    <option value="JAPAN">
+                </datalist>
+      </p>
+
+      <p>
+                <label for="address">ADDRESS / ที่อยู่</label><br>
+                <input type="text" id="address" name="address" style="width:830px; height:35px;"  required>
+      </p>
+
+      <p>
+                <label for="city">CITY / เมือง</label><br>
+                <input type="text" id="city" name="city" style="width:830px; height:35px;"  required>
+      </p>
+
+      <table width="63%">
+            <tr>
+              <td>
+                <label for="province">PROVINCE / จังหวัด</label><br>
+                <input type="text" id="province" name="province" 
+                    style="width:400px; height:35px;" required>
+              </td>
+
+              <td>
+                <label for="post_code">POST CODE / รหัสไปรษณีย์</label><br>
+                <input type="text" id="post_code" name="post_code" 
+                      style="width:400px; height:35px;" required>
+              </td>
+            </tr>
+      </table>
+
+    <table width="62%">
+      <tr>
+        <td>
+            <label for="newsletter"><b>Subscribe to newsletter</b></label><br>
+            รับข่าวสารและโปรโมชั่น (ยกเลิกได้ทุกเมื่อ)
+        </td>
+
+        <td align="right">
+            <input type="checkbox" id="newsletter" name="newsletter">
+        </td>
+      </tr>
+    </table>
+
+    <p>
+            <button type="button" style="width:100px; height:30px;">Previous</button>
+    </p>
+
+  </form>
+</body>
+</html>
